@@ -51,6 +51,8 @@ def load_config(path, device):
         raise ValueError("config requires train.device and an integer train.seed")
     if type(predictions.get("count")) is not int or predictions["count"] < 1:
         raise ValueError("predictions.count must be a positive integer")
+    if type(predictions.get("max_detections")) is not int or predictions["max_detections"] < 1:
+        raise ValueError("predictions.max_detections must be a positive integer")
     confidence = predictions.get("confidence")
     if type(confidence) not in (int, float) or not 0 <= confidence <= 1:
         raise ValueError("predictions.confidence must be between 0 and 1")
@@ -137,14 +139,18 @@ def train_and_evaluate(config, data, paths, dataset_root, run, writer, metadata)
     prediction = config["predictions"]
     examples = run / "predictions"
     examples.mkdir()
+    preview_counts = {}
     for path in paths["test"][:prediction["count"]]:
         with Image.open(path) as image:
             result = model.predict(image.convert("RGB"), imgsz=training["imgsz"],
-                                   conf=prediction["confidence"], device=training["device"],
+                                   conf=prediction["confidence"], max_det=prediction["max_detections"],
+                                   device=training["device"],
                                    verbose=False)[0]
+        preview_counts[path.stem] = len(result.boxes)
         target = examples / (path.stem + ".jpg")
         result.plot(pil=True).save(target, quality=90)
         log_image(writer, f"test/predictions/{path.stem}", target, step)
+    save_json(examples / "counts.json", preview_counts)
 
 
 def main():

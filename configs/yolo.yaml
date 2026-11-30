@@ -1,7 +1,7 @@
 model: yolo11n.pt
 train:
-  epochs: 3
-  imgsz: 416
+  epochs: 5
+  imgsz: 640
   batch: 4
   device: cpu
   workers: 0
@@ -10,8 +10,11 @@ train:
   amp: false
   optimizer: AdamW
   lr0: 0.001
+  nbs: 4
+  warmup_epochs: 0.0
   mosaic: 0.0
   plots: true
 predictions:
   count: 4
-  confidence: 0.10
+  confidence: 0.001
+  max_detections: 15
