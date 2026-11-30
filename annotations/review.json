@@ -1,0 +1,181 @@
+{
+  "0 - 2025-04-16 16-59-56-449_00009570.jpg": {
+    "scene": "m11_camera",
+    "action": "added",
+    "note": "Добавлены различимые автомобили и фургон."
+  },
+  "0 - 2025-04-16 16-59-56-449_00026790.jpg": {
+    "scene": "m11_camera",
+    "action": "retained"
+  },
+  "000000012993.jpg": {
+    "scene": "coco_named_examples",
+    "action": "added",
+    "note": "Добавлены автобус, велосипедист, велосипед, автомобиль и видимый человек справа."
+  },
+  "000000137491.jpg": {
+    "scene": "coco_named_examples",
+    "action": "added",
+    "note": "Мотоцикл, видимый велосипед и различимые силуэты на дальнем плане."
+  },
+  "000000403134.jpg": {
+    "scene": "coco_named_examples",
+    "action": "added",
+    "note": "Два велосипеда, два велосипедиста и человек на скейтборде."
+  },
+  "000000566364.jpg": {
+    "scene": "coco_named_examples",
+    "action": "added",
+    "note": "Пикап с грузовой платформой, видимые люди и грузовой велосипед."
+  },
+  "01-04-2023 183852.png": {
+    "scene": "pobedy_intersection",
+    "action": "retained"
+  },
+  "05-04-2023 220421.png": {
+    "scene": "pobedy_intersection",
+    "action": "retained"
+  },
+  "05-04-2023 220626.png": {
+    "scene": "pobedy_intersection",
+    "action": "retained"
+  },
+  "05-04-2023 220818.png": {
+    "scene": "pobedy_intersection",
+    "action": "retained"
+  },
+  "05-04-2023 220839.png": {
+    "scene": "pobedy_intersection",
+    "action": "retained"
+  },
+  "102_9aug202317009.png": {
+    "scene": "intersection_tram_tracks",
+    "action": "added",
+    "note": "Размечены автомобили, грузовик, прицеп и различимые прохожие."
+  },
+  "10_9aug202317009.png": {
+    "scene": "intersection_tram_tracks",
+    "action": "retained"
+  },
+  "11_170709082023.png": {
+    "scene": "intersection_central",
+    "action": "retained"
+  },
+  "12_170709082023.png": {
+    "scene": "intersection_central",
+    "action": "retained"
+  },
+  "15-08-2021_Погоня_Усть-Кут38.jpg": {
+    "scene": "scene_15",
+    "action": "retained"
+  },
+  "1649839828.0003297.jpg": {
+    "scene": "scene_16",
+    "action": "added",
+    "note": "Размечены автомобили, фургоны, автобус и прохожие."
+  },
+  "1_170709082023.png": {
+    "scene": "intersection_central",
+    "action": "retained"
+  },
+  "2_170709082023.png": {
+    "scene": "intersection_central",
+    "action": "retained"
+  },
+  "2ca2bd9s-1920.jpg": {
+    "scene": "scene_19",
+    "action": "retained"
+  },
+  "3f481679a0862dadddb7d97b7351cf67.jpeg": {
+    "scene": "scene_20",
+    "action": "retained"
+  },
+  "4d3c2d6s-1920.jpg": {
+    "scene": "scene_21",
+    "action": "corrected",
+    "note": "Добавлен прицеп, гражданский автомобиль вместо police, уточнён видимый бокс автобуса."
+  },
+  "Licoil_wide_1213.png": {
+    "scene": "scene_22",
+    "action": "added",
+    "note": "Один различимый фургон на заснеженной трассе."
+  },
+  "Screenshot from 2023-06-05 14-31-50.png": {
+    "scene": "scene_23",
+    "action": "corrected",
+    "note": "Добавлен видимый фрагмент автомобиля у границы кадра."
+  },
+  "Screenshot_112.jpg": {
+    "scene": "scene_24",
+    "action": "added",
+    "note": "Размечены легковые автомобили и пикапы, включая частично видимые."
+  },
+  "screenshot_1529.png": {
+    "scene": "scene_25",
+    "action": "retained"
+  },
+  "screenshot_1760.png": {
+    "scene": "scene_26",
+    "action": "added",
+    "note": "Размечены машины и различимые прохожие. Люди за стеклом не включены."
+  },
+  "vlcsnap-2022-09-01-11h49m01s294.png": {
+    "scene": "scene_27",
+    "action": "retained"
+  },
+  "Снимок экрана от 2023-06-05 14-24-28.png": {
+    "scene": "scene_28",
+    "action": "retained"
+  },
+  "Снимок экрана от 2023-06-05 14-29-47.png": {
+    "scene": "scene_29",
+    "action": "retained"
+  },
+  "Снимок экрана от 2023-06-05 16-05-35.png": {
+    "scene": "scene_30",
+    "action": "corrected",
+    "note": "Добавлены пропуски на переднем плане, уточнён класс маркированного автомобиля, удалены боксы без подтверждённого объекта у нижней границы."
+  },
+  "Снимок экрана от 2023-06-06 10-13-51.png": {
+    "scene": "scene_31",
+    "action": "retained"
+  },
+  "Снимок экрана от 2023-06-07 14-29-35.png": {
+    "scene": "scene_32",
+    "action": "corrected",
+    "note": "Добавлен видимый кузов грузовика слева."
+  },
+  "Снимок экрана от 2023-06-07 14-47-51.png": {
+    "scene": "fountain_intersection",
+    "action": "corrected",
+    "note": "Добавлен частично видимый прохожий возле сквера."
+  },
+  "Снимок экрана от 2023-06-07 14-48-31.png": {
+    "scene": "fountain_intersection",
+    "action": "corrected",
+    "note": "Добавлены пропущенные автомобиль и люди возле сквера и перехода."
+  },
+  "Снимок экрана от 2023-06-07 14-51-32.png": {
+    "scene": "scene_35",
+    "action": "corrected",
+    "note": "Добавлены два частично видимых человека за светлой машиной."
+  },
+  "Снимок экрана от 2023-06-07 16-42-06.png": {
+    "scene": "fountain_intersection",
+    "action": "corrected",
+    "note": "Два ID 11 заменены на pedestrian по видимым фигурам, добавлен жёлтый микроавтобус."
+  },
+  "Снимок экрана от 2023-06-08 11-35-27.png": {
+    "scene": "scene_37",
+    "action": "retained"
+  },
+  "Снимок экрана от 2023-06-08 11-38-38.png": {
+    "scene": "snowy_accident",
+    "action": "retained"
+  },
+  "Снимок экрана от 2023-06-08 11-38-52.png": {
+    "scene": "snowy_accident",
+    "action": "corrected",
+    "note": "Боксы пожарной машины и повреждённого авто перерисованы. Удалены неподтверждённые боксы возле кромки и дорожных артефактов. Добавлены автомобили и прохожий. Добавлен видимый фрагмент автомобиля у границы кадра."
+  }
+}
